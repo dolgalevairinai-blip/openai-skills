@@ -1,0 +1,4 @@
+interface:
+  display_name: "Post-Adapt Cover Letter Research"
+  short_description: "Research company and role context for cover letter."
+  default_prompt: "Use $post-adapt-cover-letter-research after $adapt-cv-docx with the same vacancy URL and adapted CV to build company/role research and draft a tailored cover letter."
